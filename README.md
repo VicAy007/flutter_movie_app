@@ -187,7 +187,7 @@ Le flux d'authentification repose sur `supabase_flutter`, qui gère nativement :
 ### Installation
 
 ```bash
-git clone https://github.com/<votre-utilisateur>/flutter_movie_app.git
+git clone https://github.com/VicAy007/flutter_movie_app.git
 cd flutter_movie_app
 
 # Installation des dépendances
@@ -200,15 +200,6 @@ Copier le fichier d'exemple et renseigner vos propres clés :
 
 ```bash
 cp .env.example .env
-```
-
-```env
-TMDB_API_KEY=votre_cle_api_tmdb
-TMDB_BASE_URL=https://api.themoviedb.org/3
-TMDB_IMAGE_BASE_URL=https://image.tmdb.org/t/p/w500
-
-SUPABASE_URL=https://xxxxxxxxxxxx.supabase.co
-SUPABASE_ANON_KEY=votre_cle_anon_supabase
 ```
 
 > ⚠️ Le fichier `.env` est listé dans `.gitignore` et ne doit **jamais** être
