@@ -1,0 +1,29 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environnement (secrets)
+.env
+
+# Code généré (régénérable via build_runner)
+*.g.dart
+*.freezed.dart
+
+# Coverage
+coverage/
+
+# Plateformes (build artifacts)
+android/app/debug
+android/app/profile
+android/app/release
+ios/Flutter/Flutter.podspec
