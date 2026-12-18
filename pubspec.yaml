@@ -15,7 +15,7 @@ dependencies:
 
   # --- Réseau ---
   dio: ^5.4.3                     # Client HTTP avec support des intercepteurs
-  connectivity_plus: ^6.0.3       # Détection de l'état du réseau (online/offline)
+  connectivity_plus: ^7.3.2       # Détection de l'état du réseau (online/offline)
 
   # --- Auth / Backend ---
   supabase_flutter: ^2.5.6        # Auth JWT + refresh token géré nativement
@@ -23,7 +23,7 @@ dependencies:
   # --- Persistance locale / Cache ---
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-  flutter_secure_storage: ^9.2.2  # Stockage sécurisé des tokens JWT
+  flutter_secure_storage: ^11.2.0  # Stockage sécurisé des tokens JWT
 
   # --- Gestion d'état ---
   flutter_riverpod: ^2.5.1
@@ -31,16 +31,18 @@ dependencies:
 
   # --- Sérialisation JSON ---
   json_annotation: ^4.9.0
-  equatable: ^2.0.5                # Comparaison de valeur pour les entités/erreurs
+  equatable: ^3.0.0                # Comparaison de valeur pour les entités/erreurs
   dartz: ^0.10.1                    # Either<Failure, T> pour la gestion fonctionnelle des erreurs
 
   # --- Utilitaires ---
-  flutter_dotenv: ^5.1.0
-  cached_network_image: ^3.3.1
-  intl: ^0.19.0
+  flutter_dotenv: ^6.0.2
+  cached_network_image: ^4.1.2
+  intl: ^0.20.3
 
-  flutter_lints: ^4.0.0
-  cupertino_icons: ^1.0.8
+  flutter_lints: ^6.0.0
+  cupertino_icons: ^2.0.0
+  cupertino_ui: ^1.1.8
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
@@ -60,4 +62,3 @@ flutter:
   uses-material-design: true
   assets:
     - .env
-    - assets/images/

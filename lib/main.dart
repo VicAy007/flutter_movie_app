@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
@@ -52,7 +52,8 @@ class MyApp extends ConsumerWidget {
       // Routage minimal basé sur l'état d'authentification : redirige
       // automatiquement vers le login si le token est absent/invalide
       // (y compris suite à un forceLogout() déclenché par l'AuthInterceptor).
-      home: authState.isAuthenticated ? const _HomeShell() : const LoginScreen(),
+      home:
+          authState.isAuthenticated ? const _HomeShell() : const LoginScreen(),
     );
   }
 }
